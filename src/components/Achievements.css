@@ -1,0 +1,44 @@
+.achievements {
+  background: var(--sand);
+  border-block: var(--border);
+}
+
+.stat-row {
+  display: flex;
+  flex-wrap: wrap; /* the number drops below the text when space runs out */
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding-block: 24px;
+  border-bottom: var(--dashed);
+}
+
+.stat-row__title {
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+}
+
+.stat-row__detail {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.stat-row__value {
+  padding: 0.1em 0.3em;
+  background: var(--lime);
+  border: var(--border);
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 7vw, 5.5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums; /* stops digits shifting while counting */
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.stat-row__value small {
+  font-size: 0.45em;
+}

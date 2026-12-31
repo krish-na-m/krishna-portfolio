@@ -1,0 +1,59 @@
+.education-list {
+  position: relative;
+  display: grid;
+  gap: 48px;
+  padding-top: 48px;
+}
+
+.education-item {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.education-item__circle {
+  position: relative; /* keeps the circle above the dashed line */
+  display: grid;
+  place-content: center;
+  width: 168px;
+  height: 168px;
+  margin: 0 auto 24px;
+  background: var(--cream);
+  border: 8px solid var(--ink);
+  border-radius: 50%;
+  color: var(--ink);
+}
+
+.education-item__result {
+  font-family: var(--font-display);
+  font-size: 3.25rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.education-item__label {
+  font-size: 0.75rem;
+}
+
+.education-item__title {
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: 1.625rem;
+}
+
+@media (min-width: 700px) {
+  .education-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* The dashed line that joins the circles */
+  .education-list::before {
+    content: '';
+    position: absolute;
+    top: 132px; /* 48px padding + half of the 168px circle */
+    right: 16%;
+    left: 16%;
+    border-top: var(--dashed);
+  }
+}

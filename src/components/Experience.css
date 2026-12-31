@@ -1,0 +1,53 @@
+.job {
+  display: grid;
+  gap: 20px;
+  padding-block: 32px;
+  border-bottom: var(--dashed);
+}
+
+.job__period {
+  justify-self: start;
+  align-self: start;
+  padding: 8px 16px;
+  background: var(--yellow);
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.job__role {
+  font-size: clamp(2rem, 4.5vw, 3.75rem);
+}
+
+.job__organization {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.job__points {
+  display: grid;
+  gap: 12px;
+  max-width: 68ch;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.job__points li {
+  padding-left: 28px;
+  text-indent: -28px; /* wrapped lines align with the text, not the dash */
+}
+
+.job__points li::before {
+  content: '— ';
+  display: inline-block;
+  width: 28px;
+  text-indent: 0;
+}
+
+@media (min-width: 960px) {
+  .job {
+    grid-template-columns: 1fr 2fr;
+  }
+}

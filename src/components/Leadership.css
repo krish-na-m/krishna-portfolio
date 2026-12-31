@@ -1,0 +1,35 @@
+.leadership-grid {
+  display: grid;
+  gap: 24px;
+  padding-top: 40px;
+}
+
+.leadership-card {
+  padding: 28px 24px;
+  border: var(--border);
+  border-radius: var(--radius-card);
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.leadership-card__title {
+  color: var(--ink);
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.leadership-card__place {
+  margin-block: 10px 20px;
+  color: var(--ink);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+@media (min-width: 700px) {
+  .leadership-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .leadership-card {
+    padding: 36px;
+  }
+}

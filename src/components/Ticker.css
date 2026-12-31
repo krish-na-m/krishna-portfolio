@@ -1,0 +1,40 @@
+.ticker {
+  overflow: hidden;
+  background: var(--lime);
+  border-bottom: var(--border);
+}
+
+.ticker__track {
+  display: flex;
+  width: max-content;
+  animation: ticker 28s linear infinite;
+}
+
+.ticker:hover .ticker__track {
+  animation-play-state: paused;
+}
+
+.ticker__group {
+  display: flex;
+}
+
+.ticker__item {
+  padding-block: 10px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ticker__item::after {
+  content: '*';
+  margin-inline: 28px;
+}
+
+/* There are 4 groups, so one group is 25% of the strip */
+@keyframes ticker {
+  to {
+    transform: translateX(-25%);
+  }
+}

@@ -1,0 +1,130 @@
+/* Classes used by more than one component */
+
+.container {
+  width: 100%;
+  max-width: 1560px;
+  margin-inline: auto;
+  padding-inline: var(--page-padding);
+}
+
+.section {
+  padding-block: var(--section-space);
+}
+
+/* .section and .container both set padding, on different sides, so they combine */
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 24px;
+  padding-bottom: 24px;
+  border-bottom: var(--dashed);
+}
+
+.section-header__number {
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.section-header__title {
+  font-size: clamp(2.25rem, 6vw, 5.25rem);
+}
+
+.section-header__note {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 30px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.button--primary {
+  background: var(--lime);
+}
+
+.button:hover {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.arrow-icon {
+  width: 20px;
+}
+
+.tag {
+  padding: 7px 16px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.bg-lime {
+  background: var(--lime);
+}
+
+.bg-mint {
+  background: var(--mint);
+}
+
+.bg-yellow {
+  background: var(--yellow);
+}
+
+/* Starts hidden. Reveal.jsx adds --visible when it scrolls into view. */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.6s,
+    transform 0.6s;
+}
+
+.reveal--visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Hidden on screen but still read out by screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 12px;
+  z-index: 20;
+  padding: 12px 20px;
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.skip-link:focus {
+  top: 12px;
+}

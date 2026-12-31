@@ -1,0 +1,28 @@
+/* The design's values in one place. Change one here and it changes everywhere. */
+:root {
+  /* Colors */
+  --cream: #fff4eb;
+  --sand: #f5e6da;
+  --ink: #15170f;
+  --lime: #d1e030;
+  --mint: #9ff080;
+  --yellow: #fcd435;
+  --muted: #5b5c52;
+  --muted-on-dark: #a3a598;
+  --faint: #c9c0b6;
+
+  /* Fonts */
+  --font-display: 'Oswald', Impact, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  /* Lines and corners */
+  --border: 2px solid var(--ink);
+  --dashed: 2px dashed #9ccc7c;
+  --radius-card: 20px;
+  --radius-pill: 999px;
+
+  /* Spacing: clamp(smallest, preferred, largest) */
+  --page-padding: clamp(20px, 4vw, 58px);
+  --section-space: clamp(72px, 10vw, 128px);
+  --navbar-height: 80px;
+}
