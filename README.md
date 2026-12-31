@@ -166,9 +166,6 @@ A gamified educational interface concept built for Peblo, a children's EdTech st
 Pebble Quest was designed around a core insight: children learn best when the learning itself feels like play. The interface uses quest metaphors, XP-style progression, and illustrated characters to keep learners engaged — built rapidly with Lovable and polished for a real-world internship application.
 
 <br/>
-</details>
-
-<details>
 
 ---
 
