@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=200&section=header&text=Krishna%20Manaswi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%2FML%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=58&descAlign=50&descColor=C4B5FD" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=200&section=header&text=Krishna%20Mohanty&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%2FML%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=58&descAlign=50&descColor=C4B5FD" />
 
 <br/>
 
@@ -169,25 +169,6 @@ Pebble Quest was designed around a core insight: children learn best when the le
 </details>
 
 <details>
-<summary><b>🤖 LendCircle — P2P Micro-Lending Platform Concept</b></summary>
-
-<br/>
-
-A peer-to-peer micro-lending platform targeting credit-invisible populations in India — specifically hostel-dwelling students and gig workers who lack formal credit history. Full PRD, pitch structure, and technical architecture designed.
-
-| Attribute | Details |
-|---|---|
-| **Stack** | MERN Stack, Supabase, KYC API integrations |
-| **Scale** | Addressable market: 50M+ credit-invisible young Indians |
-| **Performance** | Real-time loan matching, sub-second underwriting signals |
-| **Security** | KYC/AML compliance layer, encrypted financial data |
-| **Impact** | Full product specification with investor pitch structure |
-| **Repository** | [github.com/krish-na-m](https://github.com/krish-na-m) |
-
-LendCircle addresses the KYC address mismatch problem that prevents hostel-dwelling students from accessing formal credit — a friction point experienced by millions of Indian college students. The product concept includes an alternative credit scoring model using academic performance and peer trust networks.
-
-<br/>
-</details>
 
 ---
 
@@ -216,11 +197,9 @@ Contributing to the technical and creative identity of TARS — IIIT Bhubaneswar
 
 | Recognition | Details |
 |---|---|
-| 🏆 **ICPC Prelims** | Qualified for ICPC Asia Regionals Preliminary Round |
 | ⚡ **LeetCode ~1638** | Top competitive programming rating, 500+ problems solved |
 | 🚀 **HackIndia Vibe Coding 2026** | Full hackathon project submitted (SafeCylinder PWA) |
 | 🎯 **GSSoC 2026** | Active open source contributor, VoiceForge project |
-| 🌐 **Amazon ML Summer School** | Applied — emphasis on satellite imaging & RAG systems |
 | 🎨 **TARS Visual Designer** | Selected as designer for IIIT Bhubaneswar's robotics society |
 | 📚 **500+ DSA Problems** | Solved across LeetCode, Codeforces, and personal question bank |
 
@@ -256,7 +235,6 @@ Contributing to the technical and creative identity of TARS — IIIT Bhubaneswar
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-~1638%20Rating-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/krish-na-m)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-500%2B%20Problems-4C1D95?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Active-7C3AED?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Active-1E1B4B?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com)
 
 </div>
@@ -323,7 +301,6 @@ current_focus:
     - Open source contributions (GSSoC 2026 — VoiceForge, Box Office Sim)
 
   exploring:
-    - Satellite imagery analysis with computer vision
     - Agentic RAG systems with LangGraph
     - WebRTC and browser-native AI APIs
 
@@ -331,7 +308,6 @@ current_focus:
     - SDE Internships (Full Stack / Frontend / AI)
     - AI/ML Research Collaborations
     - Open Source Maintainership
-    - Amazon ML Summer School 2026
 ```
 
 ---
